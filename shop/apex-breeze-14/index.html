@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Apex Breeze 14</title>
+
+  <style>
+    :root{
+      --ink:#111;
+      --muted:#6b6b6b;
+      --rule:#d9d9d9;
+      --bg:#ffffff;
+      --serif: Georgia, "Times New Roman", Times, serif;
+      --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, "Noto Sans", "Helvetica Neue", Helvetica, sans-serif;
+    }
+
+    *{ box-sizing:border-box; }
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--ink);
+      font-family:var(--sans);
+    }
+
+    .topbar{
+      border-bottom:1px solid #eee;
+      padding:18px 24px 10px;
+    }
+    .topbar-inner{
+      max-width:1100px;
+      margin:0 auto;
+      display:flex;
+      align-items:center;
+      gap:18px;
+    }
+    .logo{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      font-weight:700;
+      letter-spacing:.2px;
+      font-size:20px;
+    }
+    .logo-mark{
+      width:22px;
+      height:22px;
+      display:inline-block;
+    }
+    .crumbs{
+      margin-left:18px;
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    .crumbline{
+      border-top:1px solid #f0f0f0;
+      padding:10px 24px;
+      background:#fafafa;
+    }
+    .crumbline-inner{
+      max-width:1100px;
+      margin:0 auto;
+      font-size:12px;
+      color:var(--muted);
+    }
+
+    .page{
+      max-width:1100px;
+      margin:0 auto;
+      padding:28px 24px 54px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap:56px;
+      align-items:start;
+    }
+
+    .media{
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+    .hero{
+      border:1px solid #eee;
+      border-radius:6px;
+      padding:12px;
+      background:#fff;
+    }
+    .hero img{
+      width:100%;
+      display:block;
+      border-radius:4px;
+    }
+
+    .thumbs{
+      display:flex;
+      gap:10px;
+      padding:10px;
+      border-top:1px solid #eee;
+      border-bottom:1px solid #eee;
+      background:#f7f7f7;
+      overflow:auto;
+    }
+    .thumb{
+      width:88px;
+      height:62px;
+      border:1px solid #ddd;
+      background:#fff;
+      border-radius:6px;
+      padding:4px;
+      cursor:pointer;
+      display:grid;
+      place-items:center;
+      opacity:.9;
+      flex:0 0 auto;
+    }
+    .thumb img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      display:block;
+      border-radius:4px;
+    }
+    .thumb[aria-current="true"]{
+      outline:2px solid #bfbfbf;
+      opacity:1;
+    }
+
+    .title{
+      text-align:center;
+      font-size:34px;
+      font-weight:700;
+      margin:8px 0 12px;
+    }
+    .price{
+      text-align:center;
+      font-family:var(--serif);
+      font-size:34px;
+      margin:0 0 22px;
+    }
+
+    .spec-head{
+      font-size:14px;
+      font-weight:700;
+      margin:0 0 14px;
+    }
+
+    .specs{
+      width:100%;
+      max-width:520px;
+      margin:0 auto;
+      font-size:14px;
+    }
+    .row{
+      padding:10px 0 12px;
+      border-bottom:1px solid var(--rule);
+    }
+    .label{
+      font-weight:700;
+      margin-bottom:3px;
+      text-decoration:underline;
+      text-underline-offset:2px;
+    }
+    .value{
+      line-height:1.35;
+      color:#222;
+    }
+
+    @media (max-width: 920px){
+      .grid{ grid-template-columns:1fr; gap:28px; }
+      .title, .price{ text-align:left; }
+      .specs{ margin:0; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="logo" aria-label="Apex">
+        <svg class="logo-mark" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 3L22 21H2L12 3Z" fill="#1f2d3d"/>
+        </svg>
+        Apex
+      </div>
+      <div class="crumbs">Computers &nbsp;&nbsp;›&nbsp;&nbsp; Laptops</div>
+    </div>
+  </div>
+
+  <div class="crumbline">
+    <div class="crumbline-inner">Computers &nbsp;&nbsp;›&nbsp;&nbsp; Laptops &nbsp;&nbsp;›&nbsp;&nbsp; Apex Breeze 14</div>
+  </div>
+
+  <main class="page">
+    <div class="grid">
+
+      <section class="media" aria-label="Product images">
+        <div class="hero">
+          <img id="heroImg" src="https://hanyoungkim87-ctrl.github.io/apex-main.png" alt="Apex Breeze 14">
+        </div>
+
+        <div class="thumbs" role="listbox" aria-label="More views">
+          <button class="thumb" type="button" aria-current="true" data-src="https://hanyoungkim87-ctrl.github.io/apex-main.png" title="View 1">
+            <img src="https://hanyoungkim87-ctrl.github.io/apex-main.png" alt="View 1">
+          </button>
+
+          <button class="thumb" type="button" aria-current="false" data-src="https://hanyoungkim87-ctrl.github.io/apex-1.png" title="View 2">
+            <img src="https://hanyoungkim87-ctrl.github.io/apex-1.png" alt="View 2">
+          </button>
+
+          <button class="thumb" type="button" aria-current="false" data-src="https://hanyoungkim87-ctrl.github.io/apex-2.png" title="View 3">
+            <img src="https://hanyoungkim87-ctrl.github.io/apex-2.png" alt="View 3">
+          </button>
+
+          <button class="thumb" type="button" aria-current="false" data-src="https://hanyoungkim87-ctrl.github.io/apex-3.png" title="View 4">
+            <img src="https://hanyoungkim87-ctrl.github.io/apex-3.png" alt="View 4">
+          </button>
+        </div>
+      </section>
+
+      <section aria-label="Product details">
+        <div class="title">Apex Breeze 14</div>
+        <div class="price">$749.00</div>
+
+        <div class="specs">
+          <div class="spec-head">System Specs</div>
+
+          <div class="row">
+            <div class="label">Processor</div>
+            <div class="value">Intel&reg; Core&trade; 5 210H Processor (E-cores up to 3.60 GHz, P-cores up to 4.80 GHz)</div>
+          </div>
+
+          <div class="row">
+            <div class="label">Memory</div>
+            <div class="value">8 GB DDR5-5200MT/s (SODIMM) (1&times;8GB)</div>
+          </div>
+
+          <div class="row">
+            <div class="label">Storage</div>
+            <div class="value">256GB M.2 2242 PCIe&reg; Gen4 TLC SSD (TCG Opal&trade;)</div>
+          </div>
+
+          <div class="row">
+            <div class="label">Display</div>
+            <div class="value">14&rdquo; FHD display (1920 &times; 1080), IPS, Anti-Glare, Non-Touch, 45% NTSC, 300 nits (typ.), 60Hz</div>
+          </div>
+
+          <div class="row">
+            <div class="label">Battery</div>
+            <div class="value">~6 hours</div>
+          </div>
+
+          <div class="row">
+            <div class="label">Weight</div>
+            <div class="value">3.1 lbs</div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script>
+    const hero = document.getElementById('heroImg');
+    const thumbs = Array.from(document.querySelectorAll('.thumb'));
+
+    thumbs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        hero.src = btn.dataset.src;
+        thumbs.forEach(t => t.setAttribute('aria-current', 'false'));
+        btn.setAttribute('aria-current', 'true');
+      });
+    });
+  </script>
+</body>
+</html>
